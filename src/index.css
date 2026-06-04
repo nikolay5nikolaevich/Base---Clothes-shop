@@ -1,0 +1,77 @@
+:root {
+  --paper: #fbfaf7;
+  --surface: #ffffff;
+  --surface-muted: #f2f0eb;
+  --ink: #161615;
+  --muted: #77736d;
+  --line: #e8e5de;
+  --line-strong: #c9c3b8;
+
+  /* Сдержанный приглушённый акцент для активного состояния избранного */
+  --accent: #9a4a3c;
+
+  /* Шкала отступов на базе 4px (покрывает текущие 6/8/12/16/18/22/36/58/82) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 36px;
+  --space-10: 58px;
+  --space-12: 82px;
+
+  /* Радиусы */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+
+  /* Тени — деликатные */
+  --shadow-sm: 0 2px 10px rgba(16, 16, 15, 0.04);
+  --shadow-md: 0 18px 50px rgba(16, 16, 15, 0.14);
+
+  /* Переходы */
+  --dur-fast: 120ms;
+  --dur: 180ms;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color: var(--ink);
+  background: var(--paper);
+  font-family: 'Helvetica Neue', Helvetica, sans-serif;
+  font-synthesis: none;
+  font-feature-settings:
+    'kern' 1,
+    'liga' 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--paper);
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
